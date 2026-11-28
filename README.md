@@ -1,7 +1,5 @@
 # start-custom-match
 starts a custom match in deadlock and retrieves the steam id for the match
-
-a macro to start customs
 made by caden
 
 so what the fuck is in this thing:
